@@ -23,7 +23,7 @@
 
   **Supervisor**                      Gunturi S. Raghavendra
 
-  **Repository Name**                 `KLH-CSE-2026-27-Team32-TripTweak`
+  **Repository Name**                 `KLH-CSE-2026-27-GENAI-Team32-TripTweak`
 
   **Project Phase**                   Planning / Initial setup
   ------------------------------------------------------------------------
@@ -39,10 +39,8 @@
   -------- -------------------------------- -----------------
          1 Monisha Raghini Chelle           2520030537
          2 N. Sai Pranavi                   2520030514
-         3 Add third member if applicable   Add roll number
+        
 
-Each team member should use their own GitHub account when contributing
-to this repository.
 
 ## Abstract
 
